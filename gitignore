@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# PyTorch / model cache
+torch_cache/
+*.pt
+*.pth
+*.ckpt
+
+# LaMa I/O (large; don't commit user images)
+lama_model/streamlit_input/input/
+lama_model/streamlit_input/output/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# Streamlit
+.streamlit/secrets.toml
